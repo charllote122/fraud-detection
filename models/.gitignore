@@ -1,0 +1,9 @@
+# Ignore all model files
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pt
+
+# But keep this README
+!README.md
